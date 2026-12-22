@@ -24,9 +24,9 @@ if [[ ${PV} == 9999 ]]; then
 	EGIT_REPO_URI="https://github.com/monero-project/monero.git"
 	EGIT_SUBMODULES=()
 else
-	VERIFY_SIG_OPENPGP_KEY_PATH=/usr/share/openpgp-keys/monero/binaryfate.asc
+	VERIFY_SIG_OPENPGP_KEY_PATH=/usr/share/openpgp-keys/${PN}.asc
 	SRC_URI="
-		https://downloads.getmonero.org/cli/source/${SOURCE_ARCHIVE}
+		https://downloads.getmonero.org/cli/${SOURCE_ARCHIVE}
 		verify-sig? ( https://raw.githubusercontent.com/monero-project/monero-site/6ab1cb954411abffa21004d664e5c3fa755922f3/downloads/hashes.txt -> ${P}-release-hashes.txt )
 	"
 	S="${WORKDIR}/${MY_P}"

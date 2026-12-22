@@ -39,7 +39,6 @@ RDEPEND="
 		dev-python/icoextract[${PYTHON_USEDEP}]
 		dev-python/idna[${PYTHON_USEDEP}]
 		dev-python/markdown[${PYTHON_USEDEP}]
-		dev-python/orjson[${PYTHON_USEDEP}]
 		dev-python/pathvalidate[${PYTHON_USEDEP}]
 		dev-python/pefile[${PYTHON_USEDEP}]
 		dev-python/pycairo[${PYTHON_USEDEP}]
@@ -155,7 +154,7 @@ pkg_postinst() {
 	gnome2_schemas_update
 
 	optfeature "extracting files from .cab files" app-arch/cabextract
-	optfeature "7-Zip archiver support" app-arch/p7zip
+	optfeature "7-Zip archiver support" app-arch/7zip
 	optfeature "Vulkan support" dev-util/vulkan-tools
 	optfeature "icon/image convertion" media-gfx/imagemagick
 	optfeature "display information support" x11-apps/xdpyinfo
