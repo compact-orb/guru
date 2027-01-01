@@ -40,7 +40,10 @@ LICENSE+=" Boost-1.0 MIT Unlicense"
 SLOT="0"
 IUSE="debug libnotify +plugins spell"
 
-RESTRICT="mirror"
+# restrict test for now. I'm looking to add test support, but running them requires
+# to package two differents local servers. Moreover the main problem is that
+# building tests fails without >=dev-cpp/magic_enum-0.10.0 (currently not in portage)
+RESTRICT="mirror test"
 
 RDEPEND="
 	dev-libs/openssl:=
@@ -133,6 +136,8 @@ src_configure() {
 	local CMAKE_BUILD_TYPE=$(usex debug Debug Release)
 
 	local mycmakeargs=(
+		-DBoost_USE_STATIC_LIBS=OFF
+		-DBUILD_TESTS=OFF
 		-DBUILD_WITH_QT6=ON
 		-DBUILD_WITH_LIBNOTIFY=$(usex libnotify)
 		-DCHATTERINO_PLUGINS=$(usex plugins)

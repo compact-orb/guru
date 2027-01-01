@@ -18,6 +18,15 @@
 
 # New entries go on top.
 
+# ingenarel (NeoJesus) <ingenarel_neojesus@disroot.org> (2026-12-29)
+# nightly version, masked so stable gets installed by default
+net-im/sable-bin:nightly
+
+# David Roman <stkw0@disroot.org> (2026-12-29)
+# Depends on dev-python/atomicwrites::gentoo which is masked
+# Removal after 2027-02-28
+media-sound/corrscope
+
 # David Roman <stkw0@disroot.org> (2026-12-24)
 # Duplicate of sys-cluster/kops::gentoo
 # Removal on 2027-01-24
@@ -91,12 +100,6 @@ gui-apps/hyprswitch
 # >=net-mail/dovecot-2.4.x. Please upgrade.
 # Removal on 2027-02-05. Bug #987990.
 net-mail/dovecot-fts-flatcurve
-
-# ingenarel (NeoJesus) <ingenarel_neojesus@disroot.org> (2026-11-25)
-# uses EAPI 7, was a dependency of www-apps/whoogle-search which got treecleaned in
-# cf834adc3ca8dc0c41c270133c63622960596f62
-# Removal on 2026-12-25
-acct-user/whoogle
 
 # David Roman <stkw0@disroot.org> (2026-05-21)
 # Depends on masked Qt5. Progress is being done, see #975836
